@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jasmin Barsales - Portfolio</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #ffe6f0;
+        color: #333;
+    }
+
+    header {
+        background: linear-gradient(135deg, #ff4d88, #ff99c8);
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+
+    nav {
+        background: #ff66a3;
+        padding: 10px;
+        text-align: center;
+    }
+
+    nav a {
+        color: white;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #ffe6f0;
+    }
+
+    section {
+        padding: 40px;
+        max-width: 900px;
+        margin: auto;
+    }
+
+    #about {
+        background: #fff0f5;
+        border-radius: 10px;
+    }
+
+    #projects {
+        background: #ffe6f0;
+        border-radius: 10px;
+    }
+
+    .projects-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+        margin-top: 20px;
+    }
+
+    .project {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        border-left: 5px solid #ff4d88;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        transition: transform 0.2s ease;
+    }
+
+    .project:hover {
+        transform: translateY(-5px);
+    }
+
+    #contact {
+        background: #fff0f5;
+        border-radius: 10px;
+    }
+
+    footer {
+        background: #ff4d88;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Jasmin Barsales</h1>
+    <p>Web Developer | Student | Designer</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I’m Jasmin Barsales from Central Philippines State University studying Bachelor of Science in Information Technology. I am passionate about learning and developing my skills in web development, programming, and system design. I enjoy creating simple, user-friendly, and functional applications that can solve real-world problems, especially those that can help communities like fisherfolk improve their productivity and access to information. As a dedicated student, I continuously explore new technologies and strive to improve my knowledge in both front-end and back-end development. I am eager to grow as an IT professional and contribute my skills to meaningful and innovative projects in the future.
+    </p>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project">
+            <h3>Student Study Hub</h3>
+            <p>
+                A web-based platform designed for students to access study materials,
+                notes, and resources in one place.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>FisherSkills System</h3>
+            <p>
+                A system designed to help fisherfolk improve ICT literacy and track productivity.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Sweet Cravings Online Shop</h3>
+            <p>
+                A simple online dessert shop concept where users can browse and view products
+                like cakes, pastries, and drinks.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>
+                A personal portfolio website built using HTML and CSS to showcase skills,
+                projects, and contact information.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: jasminm.barsales19@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 JASMIN BARSALES</p>
+</footer>
+
+</body>
+</html>
